@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival do Patrimônio Cultural de Paracatu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="menu-principal">
+        <div class="logo">Paracatu 2026</div>
+        <nav class="nav-links">
+            <a href="#inicio" class="active">Início</a>
+            <a href="#artistas">Artistas</a>
+            <a href="#programacao">Programação</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section class="boas-vindas">
+            <h1>Sabores da Nossa Terra</h1>
+            <h2>Viva a Musica Popular</h2>
+            <p>De 01 a 05 de Julho · Centro Histórico de Paracatu - MG</p>
+        </section>
+
+        <section class="galeria-artistas" id="artistas">
+
+            <a href="#modal-martnalia" class="card-link">
+                <article class="card-artista">
+                    <div class="container-foto">
+                        <img src="mart'nalia.jpg" alt="Mart'nália" class="foto-artista">
+                        <div class="info-artista-nome text-verde">
+                            <h2>Mart'nalia</h2>
+                        </div>
+                    </div>
+                    <div class="rodape-card-info">
+                        <span class="dia-semana">Quarta-Feira</span>
+                        <span class="data-destaque">01.07</span>
+                        <span class="local">Largo do Rosário</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#modal-oswaldo" class="card-link">
+                <article class="card-artista">
+                    <div class="container-foto">
+                        <img src="oswaldo.jpg" alt="Oswaldo Montenegro" class="foto-artista">
+                        <div class="info-artista-nome text-verde">
+                            <h2>Oswaldo Montenegro</h2>
+                        </div>
+                    </div>
+                    <div class="rodape-card-info">
+                        <span class="dia-semana">Quinta-Feira</span>
+                        <span class="data-destaque">02.07</span>
+                        <span class="local">Largo do Rosário</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#modal-gadu" class="card-link">
+                <article class="card-artista">
+                    <div class="container-foto">
+                        <img src="maria.jpg" alt="Maria Gadú" class="foto-artista">
+                        <div class="info-artista-nome text-bege">
+                            <h2>Maria Gadu</h2>
+                        </div>
+                    </div>
+                    <div class="rodape-card-info">
+                        <span class="dia-semana">Sexta-Feira</span>
+                        <span class="data-destaque">03.07</span>
+                        <span class="local">Largo do Rosário</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#modal-sandra" class="card-link">
+                <article class="card-artista">
+                    <div class="container-foto">
+                        <img src="sandra.jpg" alt="Sandra de Sá" class="foto-artista">
+                        <div class="info-artista-nome text-verde">
+                            <h2>Sandra de Sa</h2>
+                        </div>
+                    </div>
+                    <div class="rodape-card-info">
+                        <span class="dia-semana">Sábado</span>
+                        <span class="data-destaque">04.07</span>
+                        <span class="local">Largo do Rosário</span>
+                    </div>
+                </article>
+            </a>
+
+            <a href="#modal-tiago" class="card-link">
+                <article class="card-artista">
+                    <div class="container-foto">
+                        <img src="tiago.jpg" alt="Tiago Iorc" class="foto-artista">
+                        <div class="info-artista-nome text-verde">
+                            <h2>Tiago Iorc</h2>
+                        </div>
+                    </div>
+                    <div class="rodape-card-info">
+                        <span class="dia-semana">Domingo</span>
+                        <span class="data-destaque">05.07</span>
+                        <span class="local">Largo do Rosário</span>
+                    </div>
+                </article>
+            </a>
+
+        </section>
+</main>
+
+    <!-- ================= MODAIS COM PLAYER DE ÁUDIO INTEGRADO ================= -->
+
+    <!-- Modal Maria Gadú -->
+    <div id="modal-gadu" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#artistas" class="btn-fechar"><i class="fa-solid fa-xmark"></i></a>
+            <div class="modal-layout">
+                <h2>Maria Gadu</h2>
+                <p class="modal-descricao">Uma das vozes mais marcantes da MPB moderna se apresenta na sexta-feira no
+                    Largo do Rosário.</p>
+                <div class="audio-container">
+                    <label><i class="fa-solid fa-music"></i> Ouvir Prévia:</label>
+                    <audio controls src="maria.mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Oswaldo Montenegro -->
+    <div id="modal-oswaldo" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#artistas" class="btn-fechar"><i class="fa-solid fa-xmark"></i></a>
+            <div class="modal-layout">
+                <h2>Oswaldo Montenegro</h2>
+                <p class="modal-descricao">Show poético "Lua e Flor" cruzando gerações no palco principal.</p>
+                <div class="audio-container">
+                    <label><i class="fa-solid fa-music"></i> Ouvir Prévia:</label>
+                    <audio controls src="Oswaldo Montenegro e Clarissa - Estrelas - Oswaldo Montenegro Oficial (youtube).mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Mart'nália -->
+    <div id="modal-martnalia" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#artistas" class="btn-fechar"><i class="fa-solid fa-xmark"></i></a>
+            <div class="modal-layout">
+                <h2>Mart'nalia</h2>
+                <p class="modal-descricao">Trazendo o samba "Cabide" e muita malemolência para a abertura da programação
+                    de shows.</p>
+                <div class="audio-container">
+                    <label><i class="fa-solid fa-music"></i> Ouvir Prévia:</label>
+                    <audio controls src="Mart'nália - Cabide - Vídeo Oficial (Em Samba!) - Biscoito Fino (youtube).mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Sandra de Sá -->
+    <div id="modal-sandra" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#artistas" class="btn-fechar"><i class="fa-solid fa-xmark"></i></a>
+            <div class="modal-layout">
+                <h2>Sandra de Sa</h2>
+                <p class="modal-descricao">A rainha do soul e do pop nacional sacudindo as estruturas do Centro
+                    Histórico.</p>
+                <div class="audio-container">
+                    <label><i class="fa-solid fa-music"></i> Ouvir Prévia:</label>
+                    <audio controls src="Sandra De Sá - Olhos Coloridos (Ao Vivo) - SandraDeSaVEVO (youtube).mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Tiago Iorc -->
+    <div id="modal-tiago" class="modal-overlay">
+        <div class="modal-content">
+            <a href="#artistas" class="btn-fechar"><i class="fa-solid fa-xmark"></i></a>
+            <div class="modal-layout">
+                <h2>Tiago Iorc</h2>
+                <p class="modal-descricao">Grande show de encerramento no domingo com o sucesso "Amei Te Ver".</p>
+                <div class="audio-container">
+                    <label><i class="fa-solid fa-music"></i> Ouvir Prévia:</label>
+                    <audio controls src="amei-te-ver-áudio-oficial.mp3"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape-evento">
+        <p>Associação de Desenvolvimento Sustentável de Paracatu (ADESP) · Ministério da Cultura</p>
+    </footer>
+</body>
+</html>
